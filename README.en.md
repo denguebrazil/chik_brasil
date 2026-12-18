@@ -69,6 +69,18 @@ Clinical and demographic data must retain the variables used in the relevant blo
 
 The heat map in this version uses SciPy and Shapely and **does not require Rasterio**. The dependency list above was derived from imports and is not fully version-pinned. Cell syntax was checked; full execution depends on external datasets and was not validated for this publication.
 
+## Changes identified in the working notebook
+
+The local notebook audited on December 18, 2026 has 68 cells. The notebook available in this repository has 65 cells and retains the settings described above. The changes below apply to the local version.
+
+- **Settings:** EW 49 of 2026, with December 14, 2026 as the reference date for SINAN and GAL in the national section. The state section selects Bahia (IBGE code 29) and sets `data_analise` to December 12, 2026.
+- **Map by major geographic region:** shows probable chikungunya case totals and percentages from EW 27 through the analysis week. It complements the health-region maps and allows readers to compare the shares of Brazil's five major regions.
+- **Cases by state and municipal population size:** adds a matrix heat map and an Excel workbook with counts and percentages. Color represents the distribution of classifiable cases within each state. The comparison describes how cases are distributed across municipality size groups.
+- **Dengue heat map:** adds a separate figure for spatial comparison. Both geographic heat maps use inputs filtered from EW 27 onward. The dengue figure title indicates that start week, although the cell heading still mentions chikungunya and the execution message cites EW 1.
+- **Presentation:** several tables now specify Arial, and the health-region table has updated colors.
+
+The audit compared cell source code and checked the syntax of the local version. The notebook was not run end to end with the input datasets.
+
 ## Use and updates
 
 Keep individual-level datasets and potentially identifying outputs outside the public repository. Record the extraction date, reference EW, population sources and any adjustments for each update to support reproducibility and comparisons.
