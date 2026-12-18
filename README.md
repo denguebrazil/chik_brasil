@@ -67,6 +67,18 @@ Os dados clínicos e demográficos precisam manter as variáveis utilizadas nos 
 
 O mapa de calor desta versão usa SciPy e Shapely e **não requer Rasterio**. As dependências acima são uma lista derivada dos imports, sem versões integralmente fixadas. A sintaxe das células foi verificada; a execução completa depende das bases externas e não foi validada para esta publicação.
 
+## Alterações identificadas no notebook de trabalho
+
+O notebook local auditado em 18/12/2026 tem 68 células. O notebook disponível neste repositório tem 65 células e mantém os parâmetros descritos acima. As mudanças abaixo referem-se à versão local.
+
+- **Parâmetros:** SE 49 de 2026, com referência de 14/12/2026 para SINAN e GAL no bloco nacional. O bloco estadual seleciona Bahia (código IBGE 29) e redefine `data_analise` para 12/12/2026.
+- **Mapa por macrorregião:** mostra totais e percentuais de casos prováveis de chikungunya entre a SE 27 e a semana de análise. Complementa os mapas por região de saúde e permite comparar a participação das cinco grandes regiões do Brasil.
+- **Casos por UF e porte populacional:** acrescenta um mapa de calor matricial e uma planilha Excel com contagens e percentuais. A cor representa a distribuição dos casos classificáveis dentro de cada UF. A comparação descreve onde os casos se concentram por porte municipal.
+- **Mapa de calor de dengue:** acrescenta uma figura separada para comparação espacial. Os dois mapas de calor geográficos usam bases filtradas a partir da SE 27. O título da figura de dengue indica esse início, embora o cabeçalho da célula ainda mencione chikungunya e a mensagem de execução cite SE 1.
+- **Apresentação:** algumas tabelas passaram a definir a fonte Arial e a tabela de regiões de saúde recebeu ajustes de cor.
+
+A auditoria comparou o código das células e verificou a sintaxe da versão local. A execução completa com as bases não foi realizada.
+
 ## Uso e atualização
 
 Mantenha as bases individuais e resultados que possam identificar pessoas fora do repositório público. Registre a data de extração, a SE de referência, as fontes populacionais e eventuais ajustes a cada atualização, para permitir a reprodução e a comparação dos resultados.
